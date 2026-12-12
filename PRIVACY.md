@@ -1,0 +1,57 @@
+# Incoming – Privacy Policy
+
+**Effective date: 12 December 2026**
+
+Incoming is an Android app for Samsung Galaxy phones that keeps track of your bills and deliveries. It is made by **oblivionthedev** ("we", "us"). This policy explains what data the app collects, how it is collected, why, and the choices you have.
+
+Questions or requests: open an issue at <https://github.com/oblivionthedev/incoming-legal/issues>.
+
+## 1. Summary
+
+- You need an account to use Incoming. You can sign in with Google, GitHub or a link we email you.
+- Your bills, deliveries and app settings are saved **only on your phone**. We never upload them.
+- We don't show ads, don't use analytics, and never sell your data.
+
+## 2. What we collect and how
+
+| Data | What it is | How it's collected | Why |
+|---|---|---|---|
+| Account details | Your email address. If you sign in with Google or GitHub, also your name, profile photo and that account's ID (and GitHub username). | From Google or GitHub when you sign in with them, or from you when you choose email sign-in. Sign-in is handled by Firebase Authentication. | To create your account and keep it secure. |
+| Sign-in and security data | IP address, device information and sign-in times. | Collected automatically by Firebase Authentication when you sign in. | To protect your account and prevent abuse. |
+| Bills and deliveries | Names, amounts, due days, carriers and delivery steps you enter. | You type them in. Stored only on your phone. | To show them to you and send delivery notifications. |
+| App settings | Theme and accessibility choices. | Saved only on your phone when you change them. | To remember your preferences. |
+| Update checks | A Firebase app instance ID and your app version. | Sent to Firebase Remote Config when you open About Incoming. | To tell you when a newer version is available. |
+| Support requests | Your GitHub username and what you write. If you use Report a problem, also your phone model, Android version and app version. | Only when you choose to open a GitHub issue. Issues are public. | To answer you and fix problems. |
+
+We don't collect your location, contacts, photos, payment details or advertising ID.
+
+## 3. Who we share it with
+
+- **Google (Firebase)** provides sign-in, sign-in emails and update checks, and processes this data on our behalf. See <https://firebase.google.com/support/privacy>.
+- **GitHub**, if you sign in with GitHub or open an issue, under its own privacy statement: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
+
+We don't sell or rent your data, and we don't share it with anyone else unless the law requires it.
+
+## 4. Where it's stored and for how long
+
+- Account data is stored by Firebase (Google Cloud) until you delete your account.
+- Bills, deliveries and settings stay on your phone until you delete them, your account or the app.
+- Support issues stay on GitHub until they are deleted.
+
+## 5. Your choices and rights
+
+- You can sign out at any time.
+- You can delete your account in the app: **Settings › Account › Delete account**. This removes your account and all app data on your phone.
+- Depending on where you live (for example under the GDPR or CCPA), you may have the right to access, correct, delete or move your data, or to object to how it's used. To make a request, open an issue at the link above. You may also complain to your local data protection authority.
+
+## 6. Children
+
+Incoming is not meant for children under 13, or under the minimum age for consent to data use in your country. We don't knowingly collect their data. If you believe a child has created an account, contact us and we will delete it.
+
+## 7. Security
+
+Sign-in uses Google's and GitHub's systems, and data is sent over encrypted (HTTPS) connections. No method of storage or transfer is completely secure, but we work to protect your data.
+
+## 8. Changes to this policy
+
+If we change this policy, we will update the effective date above. If the changes are significant, we will tell you in the app. The full history of this document is visible in this repository.

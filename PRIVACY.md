@@ -1,6 +1,6 @@
 # Incoming – Privacy Policy
 
-**Effective date: 13 December 2026**
+**Effective date: 14 December 2026**
 
 Incoming is an Android app for Samsung Galaxy phones that keeps track of your bills and deliveries. It is made by **LumenUI Studios** ("we", "us"). This policy explains what data the app collects, how it is collected, why, and the choices you have.
 
@@ -9,7 +9,7 @@ Questions or requests: email <oblivion@incomingapp.uk>.
 ## 1. Summary
 
 - You need an account to use Incoming. You can sign in with Google, GitHub or a link we email you.
-- Your bills, deliveries and app settings are saved **only on your phone** (and on your Galaxy Watch, if you connect one). We never upload them.
+- Your bills, deliveries and app settings are saved **only on your phone** (and on your Galaxy Watch, if you connect one). We never upload them, unless you turn on family sharing, and then only encrypted so that we can't read them.
 - We don't show ads, don't use analytics, and never sell your data.
 
 ## 2. What we collect and how
@@ -25,7 +25,10 @@ Questions or requests: email <oblivion@incomingapp.uk>.
 | Galaxy Watch (only if you connect it) | Names, steps and due dates of your parcels on the way and next bills. | Sent from your phone directly to your paired watch over the watch connection (Wear OS Data Layer), after you enter the code shown on the watch. Not sent to us. | To show them on your watch. |
 | App settings | Theme and accessibility choices. | Saved only on your phone when you change them. | To remember your preferences. |
 | Update checks | Your app version. | Checked with the Google Play Store app on your phone when you open About Incoming. | To tell you when a newer version is available. |
-| Support requests | Your email address and what you write. If you use Report a problem, also your phone model, Android version and app version. | Only when you email us. | To answer you and fix problems. |
+| Family sharing (only if you turn it on) | The name you choose and the names, amounts, due dates and delivery steps you share. Also which accounts are in the same family, and when the list last changed. | Encrypted on your phone with a key made from the family code, then stored on our server. We never get the code, so we can't read the list. Anyone who has the code and an Incoming account can. | So family members can see each other's lists. |
+| Support messages in the app | What you write, our answers, your account ID, phone model, Android version and app version. | When you send a message in Settings › Contact support › Message us. | To answer you and fix problems. |
+| Agreements | Your account ID, the version of the terms you agreed to, the app version whose changes you confirmed reading, and when. | When you tap Continue after an update. | To know which terms apply to you. |
+| Support emails | Your email address and what you write. If you use Report a problem, also your phone model, Android version and app version. | Only when you email us. | To answer you and fix problems. |
 
 We don't collect your location, contacts, payment card details or advertising ID. Photos and files are read only when you choose or share one.
 
@@ -37,6 +40,7 @@ We don't collect your location, contacts, payment card details or advertising ID
 
 - **Google (Firebase)** provides sign-in and sign-in emails, and processes this data on our behalf. See <https://firebase.google.com/support/privacy>.
 - **Google (ML Kit)** runs on your phone to scan and read bills. The bill stays on the phone, but ML Kit can send Google technical data such as device model, app version, performance and errors. See <https://developers.google.com/ml-kit/terms>.
+- **Supabase** stores family sharing data, support messages and agreements for us on servers in the EU (Frankfurt). Like any web server, it also processes your IP address when the app connects. See <https://supabase.com/privacy>.
 - **Microsoft**, if you connect Outlook: you sign in with Microsoft, and Microsoft Graph sends your emails to your phone, under Microsoft's privacy statement: <https://privacy.microsoft.com/privacystatement>.
 - **GitHub**, if you sign in with GitHub, under its own privacy statement: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
 
@@ -46,12 +50,14 @@ We don't sell or rent your data, and we don't share it with anyone else unless t
 
 - Account data is stored by Firebase (Google Cloud) until you delete your account.
 - Bills, deliveries and settings stay on your phone until you delete them, your account or the app.
+- Family sharing data is deleted when you leave the family, sign out or delete your account. Uninstalling the app doesn't remove it.
+- Support messages in the app and agreements are kept until you delete your account.
 - Support emails are kept for as long as needed to answer you, then deleted.
 
 ## 5. Your choices and rights
 
 - You can sign out at any time.
-- You can delete your account in the app: **Settings › Account › Delete account**. This removes your account and all app data on your phone.
+- You can delete your account in the app: **Settings › Account › Delete account**. This removes your account, what we store about you on our server, and all app data on your phone.
 - Without the app, email <oblivion@incomingapp.uk> from your account's email address, as described at <https://incomingapp.uk/delete-account>. We delete it within 30 days.
 - Depending on where you live (for example under the GDPR or CCPA), you may have the right to access, correct, delete or move your data, or to object to how it's used. To make a request, email <oblivion@incomingapp.uk>. You may also complain to your local data protection authority.
 
@@ -61,7 +67,7 @@ Incoming is not meant for children under 13, or under the minimum age for consen
 
 ## 7. Security
 
-Sign-in uses Google's, GitHub's and Microsoft's systems, and data is sent over encrypted (HTTPS) connections. No method of storage or transfer is completely secure, but we work to protect your data.
+Family lists are end-to-end encrypted (AES-256). Sign-in uses Google's, GitHub's and Microsoft's systems, and data is sent over encrypted (HTTPS) connections. No method of storage or transfer is completely secure, but we work to protect your data.
 
 ## 8. Changes to this policy
 

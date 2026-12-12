@@ -1,5 +1,14 @@
 # Incoming – Changelog
 
+## 1.3.0 (December 2026)
+
+### New
+- **Family sharing:** up to 6 people see each other's bills and parcels. You choose what you share, and the lists are end-to-end encrypted. Start or join in Settings › Family sharing.
+- **Message support in the app:** Settings › Contact support › Message us. Not a live chat; we usually answer within 2 days, and you get a notification.
+
+### Privacy
+- The Privacy Policy and Terms of Service now cover family sharing, support messages in the app and the record of which terms you agreed to.
+
 ## 1.2.0 (December 2026)
 
 ### New

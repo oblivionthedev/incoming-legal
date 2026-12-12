@@ -46,6 +46,7 @@ We don't sell or rent your data, and we don't share it with anyone else unless t
 
 - You can sign out at any time.
 - You can delete your account in the app: **Settings › Account › Delete account**. This removes your account and all app data on your phone.
+- Without the app, email <oblivion@incomingapp.uk> from your account's email address, as described at <https://incomingapp.uk/delete-account>. We delete it within 30 days.
 - Depending on where you live (for example under the GDPR or CCPA), you may have the right to access, correct, delete or move your data, or to object to how it's used. To make a request, open an issue at the link above. You may also complain to your local data protection authority.
 
 ## 6. Children

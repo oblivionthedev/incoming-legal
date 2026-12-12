@@ -1,5 +1,28 @@
 # Incoming – Changelog
 
+## 1.2.0 (December 2026)
+
+### New
+- **Subscriptions and Bills** are now two lists under Payments. Press and hold an item to move it to the other one.
+- **Bills from a PDF or paper:** choose a PDF, scan the paper bill, or share it to Incoming from another app. You check the amount and due date before it's added, and the new bill takes the place of the last one from the same provider. Serbian payment QR codes (NBS IPS) are read too.
+- **Share to Incoming:** send a PDF, a photo or a text with a tracking number from any app.
+- **Paid or Payment declined** on each item, from the email that follows the charge, with a notification when a payment is declined.
+- **Price increase alerts** when a subscription charges more than last time.
+- **Calendar** of everything that's due, and a button to add a bill to your phone's calendar.
+- **Spending overview:** monthly and yearly cost, the last 6 months, and what costs the most.
+- **Help me cancel:** the right page and the steps for each subscription.
+- **What's new** opens after an update, and asks you to agree when the terms or privacy policy change.
+
+### Improved
+- New subscriptions are looked for every 2 hours, with a notification when one is found.
+- Subscriptions without a receipt for 3 months (15 for yearly ones) move to the archive, and come back if you're charged again.
+
+### Privacy
+- The Privacy Policy and Terms of Service now cover bills added as a PDF, photo or scan, and payment emails.
+
+## 1.1.3 (December 2026)
+- Google Play subscriptions are recognised in Serbian receipts and for YouTube and Google One.
+
 ## 1.1.0 (December 2026)
 
 ### New

@@ -1,6 +1,6 @@
 # Incoming – Terms of Service
 
-**Effective date: 12 December 2026**
+**Effective date: 13 December 2026**
 
 These terms are an agreement between you and **LumenUI Studios** ("we", "us"), the developer of the Incoming app ("the app"). By creating an account or using the app, you agree to these terms and to our [Privacy Policy](PRIVACY.md). If you don't agree, don't use the app.
 
@@ -16,15 +16,16 @@ You must be at least 13 years old, or the minimum age required in your country, 
 
 ## 3. What the app does, and doesn't do
 
-Incoming helps you keep track of bills and deliveries that **you enter yourself**.
+Incoming helps you keep track of subscriptions, bills and deliveries that you enter yourself, add from a PDF, photo or scan, or let the app find in your email.
 
-- It is a personal organiser, not a financial, payment or banking service. It does not pay bills for you.
-- Delivery status is updated by you. The app doesn't connect to carriers.
+- It is a personal organiser, not a financial, payment or banking service. It does not pay bills or cancel subscriptions for you.
+- Delivery status comes from your shipping emails or from you. The app doesn't connect to carriers.
+- Amounts, due dates, price changes and payment statuses are read automatically from emails and bills and can be wrong, late or missing. Check the original before you pay, cancel or rely on them.
 - Reminders, due dates and notifications depend on your phone's settings and may not always appear. **You remain responsible for paying your bills on time and following up on your deliveries.**
 
 ## 4. Your data
 
-Your bills, deliveries and settings are stored only on your phone. They belong to you, and you can delete them at any time. If you lose your phone, uninstall the app or delete your account, that data is gone and we can't recover it. How we handle personal data is described in the [Privacy Policy](PRIVACY.md).
+Your bills, deliveries and settings are stored on your phone and in your own backups, if you use them. They belong to you, and you can delete them at any time. We don't have a copy and can't recover them for you. How we handle personal data is described in the [Privacy Policy](PRIVACY.md).
 
 ## 5. Acceptable use
 
@@ -42,7 +43,7 @@ We may update, change or stop offering the app, or parts of it, at any time. We'
 
 ## 7. Third-party services
 
-Sign-in and some features rely on Google (Firebase, Gmail, Drive), GitHub and Microsoft (Outlook). Your use of those services is also covered by their own terms.
+Sign-in and some features rely on Google (Firebase, Gmail, Drive, ML Kit), GitHub and Microsoft (Outlook). Your use of those services is also covered by their own terms.
 
 ## 8. No warranty
 
@@ -50,7 +51,7 @@ The app is provided **"as is"** and **"as available"**, without warranties of an
 
 ## 9. Limitation of liability
 
-To the extent the law allows, we are not liable for indirect or consequential losses, or for losses caused by missed payments, late fees, missed deliveries or lost data. Nothing in these terms limits liability that cannot be limited by law, or your rights as a consumer under the law of the country where you live.
+To the extent the law allows, we are not liable for indirect or consequential losses, or for losses caused by missed payments, late fees, wrongly read bills, missed deliveries or lost data. Nothing in these terms limits liability that cannot be limited by law, or your rights as a consumer under the law of the country where you live.
 
 ## 10. Ending these terms
 

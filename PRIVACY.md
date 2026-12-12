@@ -4,7 +4,7 @@
 
 Incoming is an Android app for Samsung Galaxy phones that keeps track of your bills and deliveries. It is made by **oblivionthedev** ("we", "us"). This policy explains what data the app collects, how it is collected, why, and the choices you have.
 
-Questions or requests: open an issue at <https://github.com/oblivionthedev/incoming-legal/issues>.
+Questions or requests: email <oblivion@incomingapp.uk>.
 
 ## 1. Summary
 
@@ -23,7 +23,7 @@ Questions or requests: open an issue at <https://github.com/oblivionthedev/incom
 | Backups | Your bills and deliveries (and, in Android backup, app settings). Not your sign-in or Gmail permission. | When you tap Back up now, saved to a hidden Incoming folder in your own Google Drive (Drive API, `drive.appdata` permission you give). Android backup also saves them, end-to-end encrypted, to your Google account, and Samsung Smart Switch copies them to a new phone. We can't access any of these backups. | So your lists come back after reinstalling or on a new phone. |
 | App settings | Theme and accessibility choices. | Saved only on your phone when you change them. | To remember your preferences. |
 | Update checks | A Firebase app instance ID and your app version. | Sent to Firebase Remote Config when you open About Incoming. | To tell you when a newer version is available. |
-| Support requests | Your GitHub username and what you write. If you use Report a problem, also your phone model, Android version and app version. | Only when you choose to open a GitHub issue. Issues are public. | To answer you and fix problems. |
+| Support requests | Your email address and what you write. If you use Report a problem, also your phone model, Android version and app version. | Only when you email us. | To answer you and fix problems. |
 
 We don't collect your location, contacts, photos, payment details or advertising ID.
 
@@ -32,7 +32,7 @@ We don't collect your location, contacts, photos, payment details or advertising
 ## 3. Who we share it with
 
 - **Google (Firebase)** provides sign-in, sign-in emails and update checks, and processes this data on our behalf. See <https://firebase.google.com/support/privacy>.
-- **GitHub**, if you sign in with GitHub or open an issue, under its own privacy statement: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
+- **GitHub**, if you sign in with GitHub, under its own privacy statement: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
 
 We don't sell or rent your data, and we don't share it with anyone else unless the law requires it.
 
@@ -40,7 +40,7 @@ We don't sell or rent your data, and we don't share it with anyone else unless t
 
 - Account data is stored by Firebase (Google Cloud) until you delete your account.
 - Bills, deliveries and settings stay on your phone until you delete them, your account or the app.
-- Support issues stay on GitHub until they are deleted.
+- Support emails are kept for as long as needed to answer you, then deleted.
 
 ## 5. Your choices and rights
 

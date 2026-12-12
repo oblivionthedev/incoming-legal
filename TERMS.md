@@ -62,4 +62,4 @@ If we change these terms, we'll update the effective date above and, for signifi
 
 ## 12. Contact
 
-Questions about these terms: open an issue at <https://github.com/oblivionthedev/incoming-legal/issues>.
+Questions about these terms: email <oblivion@incomingapp.uk>.

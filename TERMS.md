@@ -42,7 +42,7 @@ We may update, change or stop offering the app, or parts of it, at any time. We'
 
 ## 7. Third-party services
 
-Sign-in and some features rely on Google (Firebase) and GitHub. Your use of those services is also covered by their own terms.
+Sign-in and some features rely on Google (Firebase, Gmail, Drive), GitHub and Microsoft (Outlook). Your use of those services is also covered by their own terms.
 
 ## 8. No warranty
 

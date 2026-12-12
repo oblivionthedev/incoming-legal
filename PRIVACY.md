@@ -9,7 +9,7 @@ Questions or requests: email <oblivion@incomingapp.uk>.
 ## 1. Summary
 
 - You need an account to use Incoming. You can sign in with Google, GitHub or a link we email you.
-- Your bills, deliveries and app settings are saved **only on your phone**. We never upload them.
+- Your bills, deliveries and app settings are saved **only on your phone** (and on your Galaxy Watch, if you connect one). We never upload them.
 - We don't show ads, don't use analytics, and never sell your data.
 
 ## 2. What we collect and how
@@ -18,20 +18,24 @@ Questions or requests: email <oblivion@incomingapp.uk>.
 |---|---|---|---|
 | Account details | Your email address. If you sign in with Google or GitHub, also your name, profile photo and that account's ID (and GitHub username). | From Google or GitHub when you sign in with them, or from you when you choose email sign-in. Sign-in is handled by Firebase Authentication. | To create your account and keep it secure. |
 | Sign-in and security data | IP address, device information and sign-in times. | Collected automatically by Firebase Authentication when you sign in. | To protect your account and prevent abuse. |
-| Bills and deliveries | Names, amounts, due days, carriers, delivery steps, order numbers, subscription IDs, providers and receipt numbers. | You type them in, or the app finds them in Gmail if you connect it. Stored on your phone and in your own phone backup (see below). | To show them to you and send delivery notifications. |
-| Gmail (only if you connect it) | Emails from the last 30–40 days whose subjects look like orders, shipping updates or receipts. | Read through Google's Gmail API with read-only permission you give. Processed on your phone only; the emails are never uploaded, stored or read by a person. Only the details added to your lists are kept. | To add deliveries and subscriptions for you. |
-| Backups | Your bills and deliveries (and, in Android backup, app settings). Not your sign-in or Gmail permission. | When you tap Back up now, saved to a hidden Incoming folder in your own Google Drive (Drive API, `drive.appdata` permission you give). Android backup also saves them, end-to-end encrypted, to your Google account, and Samsung Smart Switch copies them to a new phone. We can't access any of these backups. | So your lists come back after reinstalling or on a new phone. |
+| Bills and deliveries | Names, amounts, due days, carriers, delivery steps, order numbers, subscription IDs, providers and receipt numbers. | You type them in, or the app finds them in Gmail or Outlook if you connect them. Stored on your phone and in your own phone backup (see below). | To show them to you and send delivery notifications and bill, free-trial and return reminders. |
+| Gmail and Outlook (only if you connect them) | Emails from the last 30–40 days whose subjects look like orders, shipping updates or receipts. | Read through Google's Gmail API or Microsoft Graph with read-only permission you give. Processed on your phone only; the emails are never uploaded, stored or read by a person. Only the details added to your lists are kept. | To add deliveries and subscriptions for you. |
+| Backups | Your bills and deliveries (and, in Android backup, app settings). Not your sign-in or your Gmail or Outlook permission. | When you tap Back up now, saved to a hidden Incoming folder in your own Google Drive (Drive API, `drive.appdata` permission you give). Android backup also saves them, end-to-end encrypted, to your Google account, and Samsung Smart Switch copies them to a new phone. We can't access any of these backups. | So your lists come back after reinstalling or on a new phone. |
+| Galaxy Watch (only if you connect it) | Names, steps and due dates of your parcels on the way and next bills. | Sent from your phone directly to your paired watch over the watch connection (Wear OS Data Layer), after you enter the code shown on the watch. Not sent to us. | To show them on your watch. |
 | App settings | Theme and accessibility choices. | Saved only on your phone when you change them. | To remember your preferences. |
-| Update checks | A Firebase app instance ID and your app version. | Sent to Firebase Remote Config when you open About Incoming. | To tell you when a newer version is available. |
+| Update checks | Your app version. | Checked with the Google Play Store app on your phone when you open About Incoming. | To tell you when a newer version is available. |
 | Support requests | Your email address and what you write. If you use Report a problem, also your phone model, Android version and app version. | Only when you email us. | To answer you and fix problems. |
 
 We don't collect your location, contacts, photos, payment details or advertising ID.
 
 **Google user data.** Incoming's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Gmail data is used only to add deliveries and subscriptions to your lists, and Google Drive access only to store and read your own Incoming backup. Neither is transferred to anyone, used for ads, or read by humans. To delete the Drive backup, open Google Drive › Settings › Manage apps › Incoming. You can disconnect Gmail in Settings, or remove access at myaccount.google.com/permissions.
 
+**Microsoft user data.** If you connect Outlook, Incoming asks Microsoft for read-only mail access (`Mail.Read`) and your email address (`User.Read`). Emails are read on your phone only to add deliveries and subscriptions; they are not transferred to anyone, used for ads, or read by humans. You can disconnect Outlook in Settings, or remove access at account.microsoft.com › Privacy › Apps and services.
+
 ## 3. Who we share it with
 
-- **Google (Firebase)** provides sign-in, sign-in emails and update checks, and processes this data on our behalf. See <https://firebase.google.com/support/privacy>.
+- **Google (Firebase)** provides sign-in and sign-in emails, and processes this data on our behalf. See <https://firebase.google.com/support/privacy>.
+- **Microsoft**, if you connect Outlook: you sign in with Microsoft, and Microsoft Graph sends your emails to your phone, under Microsoft's privacy statement: <https://privacy.microsoft.com/privacystatement>.
 - **GitHub**, if you sign in with GitHub, under its own privacy statement: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
 
 We don't sell or rent your data, and we don't share it with anyone else unless the law requires it.
@@ -47,7 +51,7 @@ We don't sell or rent your data, and we don't share it with anyone else unless t
 - You can sign out at any time.
 - You can delete your account in the app: **Settings › Account › Delete account**. This removes your account and all app data on your phone.
 - Without the app, email <oblivion@incomingapp.uk> from your account's email address, as described at <https://incomingapp.uk/delete-account>. We delete it within 30 days.
-- Depending on where you live (for example under the GDPR or CCPA), you may have the right to access, correct, delete or move your data, or to object to how it's used. To make a request, open an issue at the link above. You may also complain to your local data protection authority.
+- Depending on where you live (for example under the GDPR or CCPA), you may have the right to access, correct, delete or move your data, or to object to how it's used. To make a request, email <oblivion@incomingapp.uk>. You may also complain to your local data protection authority.
 
 ## 6. Children
 
@@ -55,7 +59,7 @@ Incoming is not meant for children under 13, or under the minimum age for consen
 
 ## 7. Security
 
-Sign-in uses Google's and GitHub's systems, and data is sent over encrypted (HTTPS) connections. No method of storage or transfer is completely secure, but we work to protect your data.
+Sign-in uses Google's, GitHub's and Microsoft's systems, and data is sent over encrypted (HTTPS) connections. No method of storage or transfer is completely secure, but we work to protect your data.
 
 ## 8. Changes to this policy
 

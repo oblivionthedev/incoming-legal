@@ -18,12 +18,16 @@ Questions or requests: open an issue at <https://github.com/oblivionthedev/incom
 |---|---|---|---|
 | Account details | Your email address. If you sign in with Google or GitHub, also your name, profile photo and that account's ID (and GitHub username). | From Google or GitHub when you sign in with them, or from you when you choose email sign-in. Sign-in is handled by Firebase Authentication. | To create your account and keep it secure. |
 | Sign-in and security data | IP address, device information and sign-in times. | Collected automatically by Firebase Authentication when you sign in. | To protect your account and prevent abuse. |
-| Bills and deliveries | Names, amounts, due days, carriers and delivery steps you enter. | You type them in. Stored only on your phone. | To show them to you and send delivery notifications. |
+| Bills and deliveries | Names, amounts, due days, carriers, delivery steps, order numbers, subscription IDs, providers and receipt numbers. | You type them in, or the app finds them in Gmail if you connect it. Stored on your phone and in your own phone backup (see below). | To show them to you and send delivery notifications. |
+| Gmail (only if you connect it) | Emails from the last 30–40 days whose subjects look like orders, shipping updates or receipts. | Read through Google's Gmail API with read-only permission you give. Processed on your phone only; the emails are never uploaded, stored or read by a person. Only the details added to your lists are kept. | To add deliveries and subscriptions for you. |
+| Backups | Your bills, deliveries and app settings (not your sign-in or Gmail permission). | Android backup saves them, end-to-end encrypted, to your Google account; Samsung Smart Switch copies them to a new phone. We can't access them. | So your lists come back after reinstalling or on a new phone. |
 | App settings | Theme and accessibility choices. | Saved only on your phone when you change them. | To remember your preferences. |
 | Update checks | A Firebase app instance ID and your app version. | Sent to Firebase Remote Config when you open About Incoming. | To tell you when a newer version is available. |
 | Support requests | Your GitHub username and what you write. If you use Report a problem, also your phone model, Android version and app version. | Only when you choose to open a GitHub issue. Issues are public. | To answer you and fix problems. |
 
 We don't collect your location, contacts, photos, payment details or advertising ID.
+
+**Google user data.** Incoming's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Gmail data is used only to add deliveries and subscriptions to your lists, isn't transferred to anyone, isn't used for ads, and isn't read by humans. You can disconnect Gmail in Settings, or remove access at myaccount.google.com/permissions.
 
 ## 3. Who we share it with
 

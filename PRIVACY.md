@@ -2,7 +2,7 @@
 
 **Effective date: 12 December 2026**
 
-Incoming is an Android app for Samsung Galaxy phones that keeps track of your bills and deliveries. It is made by **oblivionthedev** ("we", "us"). This policy explains what data the app collects, how it is collected, why, and the choices you have.
+Incoming is an Android app for Samsung Galaxy phones that keeps track of your bills and deliveries. It is made by **LumenUI Studios** ("we", "us"). This policy explains what data the app collects, how it is collected, why, and the choices you have.
 
 Questions or requests: email <oblivion@incomingapp.uk>.
 

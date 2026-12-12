@@ -2,7 +2,7 @@
 
 **Effective date: 12 December 2026**
 
-These terms are an agreement between you and **oblivionthedev** ("we", "us"), the developer of the Incoming app ("the app"). By creating an account or using the app, you agree to these terms and to our [Privacy Policy](PRIVACY.md). If you don't agree, don't use the app.
+These terms are an agreement between you and **LumenUI Studios** ("we", "us"), the developer of the Incoming app ("the app"). By creating an account or using the app, you agree to these terms and to our [Privacy Policy](PRIVACY.md). If you don't agree, don't use the app.
 
 ## 1. Who can use Incoming
 
